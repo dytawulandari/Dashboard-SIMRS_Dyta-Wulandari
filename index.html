@@ -387,7 +387,11 @@
               </div>
               <div class="field">
                 <label for="doctor">DPJP <span class="required">*</span></label>
-                <input id="doctor" name="doctor" placeholder="Nama dokter penanggung jawab" required>
+                <select id="doctor" name="doctor">
+                <option value="">Pilih Dokter Penanggungjawab Pasien</option>option>
+                <option>dr.Rina Kusuma</option><option>dr.Maya Putri,Sp.A</option><option>dr.Andi Wijaya,Sp.PD</option><option>dr.Hendra Saputra,Sp.JP</option>
+                  <option>drg.Nadia Rahmawati</option><option>"dr.Kartika Sari,Sp.OG</option><option>dr.Dewi Anggraini,Sp.S</option><option>"dr.Arif Hidayat,Sp.B</option><option>dr.Citra Lestari,Sp.P</option>
+                </select>                
               </div>
               <div class="field wide">
                 <label for="address">Alamat <span class="required">*</span></label>
@@ -624,11 +628,11 @@
 
       document.getElementById("demo-button").addEventListener("click", () => {
         const demoPatients = [
-          { medicalRecord: "RM-2025-001", nik: "3174011205900001", name: "Aditya Pratama", birthDate: "1990-05-12", gender: "Laki-laki", serviceType: "Rawat Jalan", destination: "Poli Penyakit Dalam", doctor: "dr. Maya Putri, Sp.PD", address: "Jl. Melati No. 12, Jakarta" },
-          { medicalRecord: "RM-2025-002", nik: "3273054808920002", name: "Nadia Permata", birthDate: "1992-08-08", gender: "Perempuan", serviceType: "Rawat Inap", destination: "Anggrek", doctor: "dr. Budi Santoso, Sp.JP", address: "Jl. Kenanga No. 8, Bandung" },
-          { medicalRecord: "RM-2025-003", nik: "3578012301150003", name: "Rafi Alfarizi", birthDate: "2015-01-23", gender: "Laki-laki", serviceType: "Rawat Jalan", destination: "Poli Anak", doctor: "dr. Sinta Lestari, Sp.A", address: "Jl. Mawar No. 4, Surabaya" },
-          { medicalRecord: "RM-2025-004", nik: "3374126507840004", name: "Dewi Anggraini", birthDate: "1984-07-25", gender: "Perempuan", serviceType: "Rawat Inap", destination: "Melati", doctor: "dr. Arif Nugroho, Sp.B", address: "Jl. Cempaka No. 21, Semarang" },
-          { medicalRecord: "RM-2025-005", nik: "3671020401990005", name: "Farhan Maulana", birthDate: "1999-01-04", gender: "Laki-laki", serviceType: "Rawat Jalan", destination: "Poli Umum", doctor: "dr. Rina Amelia", address: "Jl. Flamboyan No. 3, Tangerang" }
+          { medicalRecord: "RM-2025-001", nik: "3174011205900001", name: "Aditya Pratama", birthDate: "1990-05-12", gender: "Laki-laki", serviceType: "Rawat Jalan", destination: "Poli Penyakit Dalam", doctor: "dr.Andi Wijaya,Sp.PD", address: "Jl. Melati No. 12, Jakarta" },
+          { medicalRecord: "RM-2025-002", nik: "3273054808920002", name: "Nadia Permata", birthDate: "1992-08-08", gender: "Perempuan", serviceType: "Rawat Inap", destination: "Anggrek", doctor: "dr.Hendra Saputra,Sp.JP", address: "Jl. Kenanga No. 8, Bandung" },
+          { medicalRecord: "RM-2025-003", nik: "3578012301150003", name: "Rafi Alfarizi", birthDate: "2015-01-23", gender: "Laki-laki", serviceType: "Rawat Jalan", destination: "Poli Anak", doctor: "dr.Maya Putri,Sp.A", address: "Jl. Mawar No. 4, Surabaya" },
+          { medicalRecord: "RM-2025-004", nik: "3374126507840004", name: "Dewi Anggraini", birthDate: "1984-07-25", gender: "Perempuan", serviceType: "Rawat Inap", destination: "Melati", doctor: "dr.Arif Hidayat,Sp.B", address: "Jl. Cempaka No. 21, Semarang" },
+          { medicalRecord: "RM-2025-005", nik: "3671020401990005", name: "Farhan Maulana", birthDate: "1999-01-04", gender: "Laki-laki", serviceType: "Rawat Jalan", destination: "Poli Umum", doctor: "dr. Rina Kusuma", address: "Jl. Flamboyan No. 3, Tangerang" }
         ];
         let added = 0;
         demoPatients.forEach((demoPatient) => {
